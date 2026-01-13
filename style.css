@@ -1,0 +1,145 @@
+/* Global */
+
+h1, h2, h3, h4, h5, h6, p, li, a{
+    font-family: "montserrat", sans-serif;
+    color: #404040;
+}
+h2{
+    font-size: 27.6px;
+}
+
+h3{
+    font-size: 23px;
+}
+
+/* cabeçalho */
+
+.item-lista-cabecalho a{
+    font-family: "montserrat", sans-serif;
+    font-size: 14x;
+    color: #112e61;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* hero */
+
+h1{
+    font-family: "montserrat", sans-serif;
+    color: #404040;
+    font-size: 33.2px;
+    font-weight: 600;
+}
+.hero-paragrafo{
+    font-family: "montserrat", sans-serif;
+    color: #404040;
+    font-size: 19.2px;
+}
+.hero-botao a{
+    font-size: 24px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: "montserrat", sans-serif;
+    font-weight: 700;
+}
+
+/* gratuitos */
+
+.gratuito-h2{
+    font-size: 27.6px;
+    font-weight: 400;
+}
+.gratuito-h3{
+    font-size: 23px;
+    font-weight: 700;
+}
+.gratuito-realce{
+    color: #7A40BE;
+}
+.gratuito-link-lista{
+    text-decoration: none;
+}
+
+/* diferenciais */
+
+.diferenciais-h2{
+    font-size: 27.6px;
+    color: #FFFFFF;
+}
+.diferenciais-p{
+    font-size: 19.2;
+    color: #FFFFFF;
+}
+.diferenciais-h3{
+    font-size: 23px;
+    font-weight: 700;
+    color: #005E88;
+}
+.diferenciais-h3-empresas a{
+    font-size: 23px;
+    color: #005E88;
+    text-decoration: none;
+}
+
+/* o que falam */
+
+.botao-oquefalam{
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF ;
+}
+.botao-oquefalam a{
+    text-decoration: none;
+}
+
+/* na midia */
+
+.h2-namidia{
+    font-size: 27.6px;
+    font-weight: 400;
+}
+.blog-postadoem a{
+    color: #f7a70c;
+    text-decoration: none;
+}
+.blog-titulopost{
+    font-size: 23px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.blog-descricaopost{
+    font-size: 16px;
+}
+
+/* como ajudar */
+
+.realce-semibold{
+    font-weight: 600;
+}
+.comoajudar-lista a{
+    color: #008FF7;
+    font-weight: 600;
+}
+.comoajudar-paragrafo a{
+    color: #008FF7;
+    font-weight: 600;
+}
+.comoajudar-lista{
+    font-size: 19px;
+}
+
+/* Fale conosco */
+
+.rodape-titulo, .rodape-subtitulo, .rodape-seg-subtitulo{
+    font-weight: 600;
+}
+.rodape-titulo{
+    font-size: 23px;
+}
+.rodape-subtitulo{
+    font-size: 19px;
+}
+.rodape-link{
+    color: #1a77a4;
+}
